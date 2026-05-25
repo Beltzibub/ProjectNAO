@@ -91,7 +91,7 @@ class NaoAppWindow(object):
         self.root = tk.Tk()
         self.root.title("NAO Control Panel")
         self.root.configure(bg=BG)
-        self.root.state("zoomed")
+        self.root.attributes("-zoomed", True)
         self.root.protocol("WM_DELETE_WINDOW", self._on_close)
 
         self.font_title = tkFont.Font(family="Segoe UI", size=18, weight="bold")
